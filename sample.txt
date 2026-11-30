@@ -1,0 +1,11 @@
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+this is line {i} of my file
+appended line
